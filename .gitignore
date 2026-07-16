@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files
+*.db
+secure_chat.db
+
+# Log files
+*.log
+server.log
+
+# PyInstaller build/dist
+build/
+dist/
+*.spec
+
+# OS files
+.DS_Store
+Thumbs.db
